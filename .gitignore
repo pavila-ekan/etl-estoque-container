@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Dados
+*.parquet
+*.csv
+data/input/*
+data/output/*
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+.dockerignore
